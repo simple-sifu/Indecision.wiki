@@ -1,2 +1,2 @@
-Welcome to the Indecision wiki!
+[Babel](https://github.com/simple-sifu/Indecision/wiki/Babel)
 
