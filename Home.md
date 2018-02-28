@@ -1,4 +1,4 @@
-[Live-Server](https://github.com/simple-sifu/Indecision/wiki/Live-server)
+Indecision 
 
-[Babel](https://github.com/simple-sifu/Indecision/wiki/Babel)
+Learning React
 
