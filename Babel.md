@@ -1,3 +1,6 @@
+# What is it?
+Converts JSX to Javascript
+
 # Install
 npm install -g babel-cli@6.24.1
 
