@@ -40,6 +40,21 @@ Generators are defined using the special * keyword after the word function
 
 1. We can continue iterating through this until we are done or stop at any point 
 
+# Example
+
+    function* foo(){
+        let x = yield 'please give me a value for x'
+        console.log(x)
+
+        let y = yield 'please give me a value for y'
+        console.log(y)
+
+        let z = yield 'please give me a value for z'
+        console.log(z)
+
+        return (x + y + z)
+
+    }
 
 # watchers & workers
 The main saga file is usually split into two different classes of sagas
