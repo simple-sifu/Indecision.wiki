@@ -72,7 +72,26 @@ Generators are defined using the special * keyword after the word function
     generatorFoo.next(25) // stores the result you pass in into z
     //{ value: 50, done: true }
 
+# Better Use Case
+Asynchronous functions which call next when async function is done.
 
+     function request(url) {
+         makeAjaxCall(url, function(response){
+             it.next(response);
+         } );
+
+     function* main() {
+         var result1 = yield request("http://some.url.1");
+         var data = JSON.parse(result1);
+
+         var result2 = yield request("http://some.url.2?id="+ data.id);
+         var data = JSON.parse(result2);
+
+         console.log("The value you asked for: " + resp.value );
+     }
+
+     var it = main()
+     it.next() // get it all started
 
 
 # watchers & workers
