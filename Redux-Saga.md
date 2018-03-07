@@ -23,8 +23,11 @@ generators are cooperative, which means that it chooses when it will allow an in
 
 # yield/yield*
 the yield expression are used to pause the function and give out a value.
-Yield can also take in a value when we restart the function
-yield* is used to delegate to another outside generator function
+
+Yield can also take in a value when we restart the function.
+
+yield* is used to delegate to another outside generator function.
+
 
 # watchers & workers
 The main saga file is usually split into two different classes of sagas
