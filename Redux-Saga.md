@@ -17,28 +17,28 @@ Generators are defined using the special * keyword after the word function
 
 # function* generator()
 
-Generators are functions which can be exited and later re-entered. Their context (variable bindings) will be saved across re-entrances.
+* Generators are functions which can be exited and later re-entered. Their context (variable bindings) will be saved across re-entrances.
 
-generators are cooperative, which means that it chooses when it will allow an interruption so that it can cooperate with the rest of the program
+* generators are cooperative, which means that it chooses when it will allow an interruption so that it can cooperate with the rest of the program
 
 # yield/yield*
-the yield expression are used to pause the function and give out a value.
+* the yield expression are used to pause the function and give out a value.
 
-Yield can also take in a value when we restart the function.
+* Yield can also take in a value when we restart the function.
 
-yield* is used to delegate to another outside generator function.
+* yield* is used to delegate to another outside generator function.
 
 # How to run the function *
 
-We first invoke the function and store in a variable
+1. We first invoke the function and store in a variable
 
-The invocation of the function returns an iterable object back to us.
+1. The invocation of the function returns an iterable object back to us.
 
-We can call next on this object to take us to the first yield point in the function
+1. We can call next on this object to take us to the first yield point in the function
 
-This call will give us back an object with the properties of value and done
+1. This call will give us back an object with the properties of value and done
 
-We can continue iterating through this until we are done or stop at any point 
+1. We can continue iterating through this until we are done or stop at any point 
 
 
 # watchers & workers
