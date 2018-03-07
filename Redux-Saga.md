@@ -3,13 +3,13 @@ redux-saga is a library that aims to make handling side effects
 # Syntax
 Generators are defined using the special * keyword after the word function
 
-`
+``
 function* foo(){
     let x = yield 'please give me a value for x'
     let y = yield 'please give me a value for y'
     let z = yield 'please give me a value for z'
 }
-`
+``
 
 # function* generator()
 
