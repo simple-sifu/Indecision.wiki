@@ -29,7 +29,7 @@
 
 *  Watcher saga's see every action that is dispatched to the redux store, if it matches that action they are told to handle, they assign it to the worker saga.
 
-# Examples
+# Example
     //Watcher Saga
     export function* watchGetProducts() {
         yield takeEvery(actions.GET_ALL_PRODUCTS, getAllProducts)
@@ -40,3 +40,28 @@
         const products = yield call(api.getProducts)
         yield put(actions.receiveProducts(products))
     } 
+
+# More Advanced Example
+
+    //Watcher Saga
+    export function* watchCheckout() {
+        while(true) {
+            yield take(actions.CHECKOUT_REQUEST)
+            yield call(checkout)
+        }
+    }
+
+    //Worker Saga
+    export function* checkout() {
+        try{
+           const Cart = yield select(getCart)
+           yield call(api.buyProducts, cart)
+           yield put(actions.checkoutSuccess(cart))
+        }catch(error){
+           yield put(actions.checkoutFailure(error))
+        }
+    }
+        }
+        } catch(error) {
+        }
+    }
