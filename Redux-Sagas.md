@@ -87,9 +87,9 @@
 
 * put - dispatches an action
 
-    function* effects() {
-        let result = yield call(fnToRun, optionalArgsToPassToFn)
-        yield put(actionToDispatch(result))
-    }
+        function* effects() {
+            let result = yield call(fnToRun, optionalArgsToPassToFn)
+            yield put(actionToDispatch(result))
+        }
 
 * Others: fork, select, race, spawn, join, cancel
