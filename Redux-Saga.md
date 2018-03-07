@@ -28,6 +28,18 @@ Yield can also take in a value when we restart the function.
 
 yield* is used to delegate to another outside generator function.
 
+# How to run the function *
+
+We first invoke the function and store in a variable
+
+The invocation of the function returns an iterable object back to us.
+
+We can call next on this object to take us to the first yield point in the function
+
+This call will give us back an object with the properties of value and done
+
+We can continue iterating through this until we are done or stop at any point 
+
 
 # watchers & workers
 The main saga file is usually split into two different classes of sagas
