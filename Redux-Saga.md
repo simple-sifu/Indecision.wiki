@@ -45,17 +45,35 @@ Generators are defined using the special * keyword after the word function
     function* foo(){
 
         let x = yield 'please give me a value for x'
-        console.log(x)
+        console.log(x) // 8
 
         let y = yield 'please give me a value for y'
-        console.log(y)
+        console.log(y) // 17
 
         let z = yield 'please give me a value for z'
-        console.log(z)
+        console.log(z) // 25
 
         return (x + y + z)
 
     }
+
+    let generatorFoo = foo()
+    // returns an iterable object stored in generatorFoo
+
+    generatorFoo.next()
+    //{ value: "please give me a value for x", done: false }
+
+    generatorFoo.next(8) // stores the result you pass in into x
+    //{ value: "please give me a value for y", done: false }
+
+    generatorFoo.next(17) // stores the result you pass in into y
+    //{ value: "please give me a value for z", done: false }
+
+    generatorFoo.next(25) // stores the result you pass in into z
+    //{ value: 50, done: true }
+
+
+
 
 # watchers & workers
 The main saga file is usually split into two different classes of sagas
