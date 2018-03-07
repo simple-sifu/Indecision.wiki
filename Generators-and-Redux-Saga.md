@@ -1,5 +1,3 @@
-redux-saga is a library that aims to make handling side effects
-
 Generators are used for async and was introduced in ES6.
 
 # Syntax
@@ -93,6 +91,7 @@ Asynchronous functions which call next when async function is done.
      var it = main()
      it.next() // get it all started
 
+# Redux Saga
 
 # watchers & workers
 The main saga file is usually split into two different classes of sagas
