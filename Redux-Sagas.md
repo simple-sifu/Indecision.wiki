@@ -25,8 +25,6 @@
  
 
 # watchers & workers
-*  The main saga file is usually split into two different classes of sagas
-*  watchers and workers
+*  The main saga file is usually split into two different classes of sagas: watchers and workers
 
-*  Watcher saga's see every action that is dispatched to the redux store, if it matches
-*  that action they are told to handle, they assign it to the worker saga.
+*  Watcher saga's see every action that is dispatched to the redux store, if it matches that action they are told to handle, they assign it to the worker saga.
