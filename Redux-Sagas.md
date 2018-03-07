@@ -93,3 +93,28 @@
         }
 
 * Others: fork, select, race, spawn, join, cancel
+
+# Testing
+The effect creators return JS objects, so in the unit tests you can simply test each value yielded by your saga
+function with equality comparison.
+
+     //Application
+     import { call } from 'redux-saga/effects'
+  
+     function* fetchProducts() {
+         const products = yield call (Api.fetch, '/products')
+         // ...
+      }
+
+      //Test
+      import { call } from 'redux-saga/effects'
+      import Api from '...'
+
+      //expects a call instruction
+      assert.deepEqual(
+          iterator.next().value,
+          call(Api.fetch, '/products'),
+          "fetchProducts should yield an Effect call (Api.fetch,
+          './products'}"
+      )
+     
