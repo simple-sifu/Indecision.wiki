@@ -91,8 +91,3 @@ Asynchronous functions which call next when async function is done.
      var it = main()
      it.next() // get it all started
 
-# Redux Saga
-
-# watchers & workers
-The main saga file is usually split into two different classes of sagas
-
