@@ -43,6 +43,7 @@ Generators are defined using the special * keyword after the word function
 # Example
 
     function* foo(){
+
         let x = yield 'please give me a value for x'
         console.log(x)
 
