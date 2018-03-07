@@ -9,7 +9,7 @@ function* foo(){
     let y = yield 'please give me a value for y'
     let z = yield 'please give me a value for z'
 }
-> 
+<
 
 # function* generator()
 
