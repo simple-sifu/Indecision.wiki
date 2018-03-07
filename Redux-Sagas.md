@@ -92,5 +92,4 @@
         yield put(actionToDispatch(result))
     }
 
-* Others: fork, select, race, spawn, join, cancel, 
-    }
+* Others: fork, select, race, spawn, join, cancel
