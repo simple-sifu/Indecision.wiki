@@ -61,7 +61,3 @@
            yield put(actions.checkoutFailure(error))
         }
     }
-        }
-        } catch(error) {
-        }
-    }
