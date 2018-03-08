@@ -122,6 +122,8 @@ function with equality comparison.
 
     const CHOOSE_COLOR = 'CHOOSE_COLOR';
     const CHANGE_UI = 'CHANGE_UI';
+    const CHOOSE_NUMBER = 'CHOOSE_NUMBER';
+    const DO_STUFF = 'DO_STUFF';
 
     const chooseColor = (color) => ({
         type: CHOOSE_COLOR,
@@ -130,6 +132,13 @@ function with equality comparison.
         },
      });
 
+    const chooseNumber = (number) => ({
+        type: CHOOSE_NUMBER,
+        payload: {
+            number,
+        },
+    });
+
     const changeUI = (color) => ({
         type: CHANGE_UI,
         payload: {
@@ -137,9 +146,25 @@ function with equality comparison.
         },
      });
 
+     const doStuff = () => ({
+         type: DO_STUFF,
+     });
+
      function* changeColorSaga(){
          const action = yield take(CHOOSE_COLOR);
          yield put(changeUI(action.payload.color));
+     }
+
+     function* doStuffThenChangeColor() {
+         yield put(doStuff());
+         yield put(doStuff());
+         const action = yield take(CHOOSE_NUMBER);
+         if action = yield take(CHOOSE_NUMBER);
+         if action.payload.number % 2 === 0) {
+             yield put(changeUI('red'));
+         } else {
+             yield put(changeUI('blue'));
+         }
      }
 
 # Testing the Saga Generator Function
