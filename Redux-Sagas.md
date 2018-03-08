@@ -117,4 +117,54 @@ function with equality comparison.
           "fetchProducts should yield an Effect call (Api.fetch,
           './products'}"
       )
+
+# The Saga Generator Function to be tested
+
+    const CHOOSE_COLOR = 'CHOOSE_COLOR';
+    const CHANGE_UI = 'CHANGE_UI';
+
+    const chooseColor = (color) => ({
+        type: CHOOSE_COLOR,
+        payload: {
+           color,
+        },
+     });
+
+    const changeUI = (color) => ({
+        type: CHANGE_UI,
+        payload: {
+            color,
+        },
+     });
+
+     function* changeColorSaga(){
+         const action = yield take(CHOOSE_COLOR);
+         yield put(changeUI(action.payload.color));
+     }
+
+# Testing the Saga Generator Function
+
+     const gen = changeColorSaga();
+  
+     assert.deepEqual(
+         gen.next().value,
+         take(CHOOSE_COLOR),
+         'it should wait for a user to choose a color'
+     );
+
+     const color = 'red';
+     assert.deepEqual(
+         gen.next(chooseColor(color)).value,
+         put(changeUI(color)),
+         'it should dispatch an action to change the ui'
+     );
+
+     assert.deepEqual(
+         gen.next().done,
+         true,
+         'it should be done'
+     );
+
+
+
      
