@@ -1,4 +1,4 @@
-``
+`
 const square = function(x){
     return x * x;
 };
@@ -26,5 +26,5 @@ const getFirstName = (x) => {
 }
 
 console.log(getFirstName('Mike Smith'));
-``
+`
 
