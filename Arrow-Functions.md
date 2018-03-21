@@ -20,12 +20,12 @@
     // Create regular Arrow Function
     // Create arrow function using shorthand syntax
 
-    const getFirstName = (x) => {
-        return x.split(' ')[0]
+    const getFirstName = (fullName) => {
+        return fullName.split(' ')[0]
     }
 
     console.log(getFirstName('Mike Smith'));
 
-    const getFirstNameArrow = (x) => x.split(' ')[0]
+    const getFirstNameArrow = (fullName) => fullName.split(' ')[0]
 
     console.log(getFirstName('James Monrow Sam'));
