@@ -25,5 +25,7 @@
     }
 
     console.log(getFirstName('Mike Smith'));
-    
 
+    const getFirstNameArrow = (x) => x.split(' ')[0]
+
+    console.log(getFirstName('James Monrow Sam'));
