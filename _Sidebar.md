@@ -6,4 +6,4 @@
 
 [Redux Saga](https://github.com/simple-sifu/Indecision/wiki/Redux-Sagas)
 
-[Form Events] (https://github.com/simple-sifu/Indecision/wiki/form-events)
+[Form Events](https://github.com/simple-sifu/Indecision/wiki/form-events)
