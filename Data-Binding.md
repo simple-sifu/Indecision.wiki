@@ -1,0 +1,1 @@
+![data binding](https://github.com/simple-sifu/Indecision/blob/master/img/data%20binding.png)
